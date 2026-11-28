@@ -1,7 +1,7 @@
 import sqlite3
 import pymysql
 from dominio.empleado import Empleado
-from percistencia.empleado_dao import EmpleadoDAO
+from persistencia.empleado_dao import EmpleadoDAO
 
 # Agrupamos las excepciones reales de ambos motores de base de datos
 ERRORES_INTEGRIDAD = (sqlite3.IntegrityError, pymysql.err.IntegrityError)

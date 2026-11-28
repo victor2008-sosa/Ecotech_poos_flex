@@ -1,4 +1,4 @@
-from percistencia.conexion import abrir_conexion, obtener_motor
+from persistencia.conexion import abrir_conexion, obtener_motor
 from dominio.empleado import Empleado
 
 
